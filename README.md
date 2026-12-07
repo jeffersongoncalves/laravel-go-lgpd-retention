@@ -2,6 +2,10 @@
 
 # Laravel Go LGPD Retention
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-retention?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-retention/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-retention/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-retention/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-lgpd-retention?style=flat-square)](LICENSE.md)
+
 LGPD retention (art. 15 and 16) for [Laravel for Go](https://go.laravel.com): once a column's retention period ends, anonymize it with its own strategy (`Keep` columns are nullified: the legal duty to keep them ended too). Runs daily; tombstones make it idempotent and let `lgpd:retention-reapply` erase data a backup restore brought back. The work is the [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy) engine's, over the retention periods declared with [laravel-go-lgpd](https://github.com/jeffersongoncalves/laravel-go-lgpd).
 
 Go port of [jeffersongoncalves/laravel-lgpd-retention](https://github.com/jeffersongoncalves/laravel-lgpd-retention).
